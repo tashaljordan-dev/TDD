@@ -1,0 +1,23 @@
+{
+  "name": "tdd",
+  "version": "1.0.0",
+  "description": "",
+  "main": "practice.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tashaljordan-dev/TDD.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/tashaljordan-dev/TDD/issues"
+  },
+  "homepage": "https://github.com/tashaljordan-dev/TDD#readme",
+  "devDependencies": {
+    "jest": "^30.2.0"
+  }
+}
